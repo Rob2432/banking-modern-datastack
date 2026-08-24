@@ -1,0 +1,12 @@
+#data-generator
+pyyaml
+psycopg2-binary
+faker
+
+
+boto3
+fastparquet
+pandas
+
+#dbt
+dbt-snowflake
